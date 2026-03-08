@@ -38,13 +38,17 @@ body {
     cursor: pointer; 
 } 
 
-input { 
+button { 
     color: cyan;  
     border: 2px solid orange;  
     background-color: #2C1F1A;
 } 
 
-input:hover { 
+button:hover { 
     cursor: pointer; 
     color: blue;
+}
+
+label { 
+    color: lightgoldenrodyellow
 }
