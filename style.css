@@ -1,0 +1,50 @@
+p, footer li { 
+    color: orange; 
+    font-size: 15px;
+} 
+
+header li, .service p { 
+    color: cyan; 
+    font-size: 15px;
+}  
+
+header li:hover { 
+    color: blue; 
+    cursor: pointer;
+}
+
+h1, h2, h3, h4 { 
+    color: lightgoldenrodyellow;
+}
+
+body { 
+    background-color: #2C1F1A;
+} 
+
+.service { 
+    display: flex;
+    justify-content: center;
+    border: 1px solid lightgoldenrodyellow;
+    padding: 20px;
+    width: 350px;
+} 
+
+.service p { 
+    margin-left: 40px
+}
+
+.service p:hover { 
+    color: blue;
+    cursor: pointer; 
+} 
+
+input { 
+    color: cyan;  
+    border: 2px solid orange;  
+    background-color: #2C1F1A;
+} 
+
+input:hover { 
+    cursor: pointer; 
+    color: blue;
+}
